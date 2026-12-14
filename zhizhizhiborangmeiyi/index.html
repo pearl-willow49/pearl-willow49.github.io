@@ -1,0 +1,757 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蜘蜘直播_高清互动直播平台_蜘蜘直播官网</title>
+<meta name="description" content="蜘蜘直播是专注于高清流畅与实时互动的直播平台，提供游戏竞技、生活才艺、知识分享等多元内容，蜘蜘直播以稳定画质与低延迟陪伴每一位观众。">
+<meta name="keywords" content="蜘蜘直播,高清互动直播平台,蜘蜘直播官网,游戏直播,才艺直播">
+<meta name="author" content="蜘蜘直播">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="canonical" href="https://www.zhizhilive.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "蜘蜘直播",
+  "alternateName": "蜘蜘直播官网",
+  "url": "https://www.zhizhilive.example/",
+  "description": "蜘蜘直播是专注于高清流畅与实时互动的直播平台，覆盖游戏竞技、生活才艺、知识分享等多元内容。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "蜘蜘直播",
+    "url": "https://www.zhizhilive.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.zhizhilive.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#16305e;
+  --accent:#ff7a45;
+  --accent-soft:#fff1e8;
+  --ink:#1b2a4a;
+  --ink-2:#455273;
+  --line:#dfe6f3;
+  --bg:#f5f8ff;
+  --bg-card:#ffffff;
+  --ok:#12a37a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,42,74,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;outline-offset:3px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head p{color:var(--ink-2);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;font-weight:700;
+  color:var(--brand);background:rgba(31,111,235,.10);
+  padding:.25rem .7rem;border-radius:999px;margin-bottom:.9rem;
+}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:1px;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px rgba(31,111,235,.15);
+}
+.nav-links{display:flex;gap:.25rem;margin-left:auto;list-style:none;padding:0;margin-block:0}
+.nav-links a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink-2);font-size:.95rem;font-weight:500;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--bg);color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:600;
+  padding:.68rem 1.35rem;border-radius:999px;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,235,.28)}
+.btn-primary:hover{background:#1857c4;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.btn-accent{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(255,122,69,.3)}
+.btn-accent:hover{background:#f0632b;transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:3px solid rgba(31,111,235,.45);outline-offset:2px}
+
+/* ---------- hero ---------- */
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% -8%, rgba(255,122,69,.18), transparent 62%),
+    radial-gradient(760px 400px at 6% 4%, rgba(31,111,235,.20), transparent 60%),
+    linear-gradient(180deg,#ffffff 0%, var(--bg) 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,4vw,3rem);
+  align-items:center;padding:clamp(2.2rem,5vw,4rem) 0;
+}
+.hero h1{margin-bottom:.4em;color:var(--brand-deep)}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.6rem 0 1.2rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;padding:0;margin:0}
+.hero-stats li strong{display:block;font-size:1.35rem;color:var(--brand-deep)}
+.hero-stats li span{font-size:.85rem;color:var(--ink-2)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:22px;box-shadow:var(--shadow);border:1px solid var(--line);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;left:-10px;bottom:-14px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.85rem;
+  display:flex;align-items:center;gap:.55rem;color:var(--ink-2)
+}
+.live-dot{width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(255,122,69,.6);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,122,69,.55)}70%{box-shadow:0 0 0 12px rgba(255,122,69,0)}100%{box-shadow:0 0 0 0 rgba(255,122,69,0)}}
+
+/* ---------- generic grids ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--bg-card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8d8f7}
+.card h3{color:var(--brand-deep)}
+.card p:last-child{margin-bottom:0}
+.card .tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:rgba(31,111,235,.1);padding:.15rem .6rem;border-radius:999px;margin-bottom:.7rem;
+}
+
+/* ---------- live cards ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font:inherit;font-size:.9rem;cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.live-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.live-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .2s ease,box-shadow .2s ease;display:flex;flex-direction:column;
+}
+.live-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.live-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.live-card .body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.live-card h3{font-size:1.05rem;margin-bottom:.35rem}
+.live-card .meta{font-size:.82rem;color:var(--ink-2);margin-bottom:.7rem}
+.live-card .row{display:flex;align-items:center;gap:.5rem;margin-top:auto}
+.like-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .75rem;font:inherit;font-size:.85rem;cursor:pointer;color:var(--ink-2);
+  transition:all .18s ease;display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.is-liked{background:var(--accent-soft);border-color:var(--accent);color:#d9501b;font-weight:600}
+.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  padding:.3rem .75rem;font:inherit;font-size:.85rem;color:var(--ink-2);transition:all .18s ease;
+}
+.fav-btn.is-fav{background:rgba(31,111,235,.1);border-color:var(--brand);color:var(--brand);font-weight:600}
+.empty-tip{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);text-align:center;background:#fff}
+
+/* ---------- about / split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);border:1px solid var(--line);aspect-ratio:5/4;object-fit:cover}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0}
+.feature-list li{display:flex;gap:.7rem;padding:.55rem 0;border-bottom:1px dashed var(--line);color:var(--ink-2)}
+.feature-list li:last-child{border-bottom:0}
+.feature-list .tick{color:var(--ok);font-weight:800}
+
+/* ---------- faq ---------- */
+.faq{max-width:820px;margin-inline:auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;
+  padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+.faq-item button:hover{color:var(--brand)}
+.faq-item .icon{color:var(--brand);font-weight:800;transition:transform .2s ease}
+.faq-item[data-open="true"] .icon{transform:rotate(45deg)}
+.faq-item .answer{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.95rem}
+.faq-item[data-open="true"] .answer{display:block}
+
+/* ---------- numbers ---------- */
+.stats-band{
+  background:linear-gradient(135deg,var(--brand-deep),#244a8f 60%,#1f6feb);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+}
+.stats-band h2{color:#fff}
+.stats-band p{color:rgba(255,255,255,.82)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:1.4rem}
+.stats-grid div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:1rem}
+.stats-grid strong{display:block;font-size:1.6rem;line-height:1.2}
+.stats-grid span{font-size:.85rem;color:rgba(255,255,255,.8)}
+
+/* ---------- footer ---------- */
+.site-footer{background:var(--brand-deep);color:rgba(255,255,255,.82);padding:3rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.site-footer li{margin-bottom:.5rem}
+.site-footer a{color:rgba(255,255,255,.82)}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.2rem;
+  font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:rgba(255,255,255,.65)
+}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:200;box-shadow:var(--shadow)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:all .25s ease;z-index:90
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand);color:#fff}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1;max-width:640px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .live-grid{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;gap:.15rem;margin:0;
+    box-shadow:var(--shadow)
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .6rem;border-radius:8px}
+  .nav-bar{position:relative;min-height:60px}
+  .header-cta{display:none}
+  .grid-3,.grid-2,.live-grid,.split{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .hero-stats li strong{font-size:1.15rem}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .split img{order:-1}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#main" aria-label="蜘蜘直播首页"><span class="dot" aria-hidden="true"></span>蜘蜘直播</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#featured">热门直播</a></li>
+      <li><a href="#channels">频道分类</a></li>
+      <li><a href="#platform">平台实力</a></li>
+      <li><a href="#guide">观看指南</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+    <a class="btn btn-primary header-cta" href="#featured">立即观看</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">高清 · 低延迟 · 实时互动</span>
+        <h1 id="hero-title">蜘蜘直播：让每一次观看都成为双向陪伴</h1>
+        <p class="lead">蜘蜘直播以稳定流畅的画质和细腻的实时互动为核心体验，覆盖游戏竞技、生活才艺、知识分享与户外探索等多元内容。在蜘蜘直播，你看到的不只是屏幕，而是一群人正在发生的真实时刻。</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#featured">进入蜘蜘直播热门频道</a>
+          <a class="btn btn-ghost" href="#platform">了解平台能力</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>1200万+</strong><span>月活跃观众</span></li>
+          <li><strong>8.6万</strong><span>认证主播</span></li>
+          <li><strong>99.95%</strong><span>播放稳定性</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=960&q=70" alt="蜘蜘直播主播在补光灯前进行高清互动直播" loading="eager" width="960" height="720">
+        <div class="hero-badge"><span class="live-dot" aria-hidden="true"></span>蜘蜘直播晚间黄金档正在开播</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED -->
+  <section class="section" id="featured" aria-labelledby="featured-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">热门频道</span>
+        <h2 id="featured-title">今天在蜘蜘直播值得停留的直播间</h2>
+        <p>选择你感兴趣的标签，蜘蜘直播会即时筛出对应的直播间。每个频道都由运营团队与观众共同评分，画质、互动与内容节奏都会被纳入推荐参考。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="频道筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="game" aria-pressed="false">游戏竞技</button>
+        <button class="chip" data-filter="talent" aria-pressed="false">生活才艺</button>
+        <button class="chip" data-filter="know" aria-pressed="false">知识分享</button>
+        <button class="chip" data-filter="outdoor" aria-pressed="false">户外探索</button>
+      </div>
+
+      <div class="live-grid" id="liveGrid">
+        <article class="live-card" data-cat="game">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=70" alt="蜘蜘直播游戏竞技主播在电竞设备前进行实时对战" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>深夜排位局：蜘蜘直播竞技区</h3>
+            <p class="meta">主播「夜航星」· 游戏竞技 · 2.4万人在看</p>
+            <div class="row">
+              <button class="like-btn" data-count="3216" aria-pressed="false">👍 <span>3216</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="live-card" data-cat="talent">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=70" alt="蜘蜘直播才艺主播在声卡与麦克风前演唱" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>城市民谣夜：一把吉他的三小时</h3>
+            <p class="meta">主播「木木西」· 生活才艺 · 1.7万人在看</p>
+            <div class="row">
+              <button class="like-btn" data-count="2480" aria-pressed="false">👍 <span>2480</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="live-card" data-cat="know">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="蜘蜘直播知识分享主播与观众在镜头前讨论课程内容" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>镜头语言入门：三节课看懂构图</h3>
+            <p class="meta">主播「老柯讲影像」· 知识分享 · 9800人在看</p>
+            <div class="row">
+              <button class="like-btn" data-count="1836" aria-pressed="false">👍 <span>1836</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="live-card" data-cat="outdoor">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=70" alt="蜘蜘直播户外主播在山脊上架设移动网络进行实景直播" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>徒步第 14 天：山脊上的移动信号</h3>
+            <p class="meta">主播「阿原在路上」· 户外探索 · 1.1万人在看</p>
+            <div class="row">
+              <button class="like-btn" data-count="2072" aria-pressed="false">👍 <span>2072</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="live-card" data-cat="game">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=70" alt="蜘蜘直播复古游戏专区主播展示掌机与经典关卡" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>复古游戏修复计划：掌机篇</h3>
+            <p class="meta">主播「像素维修站」· 游戏竞技 · 7600人在看</p>
+            <div class="row">
+              <button class="like-btn" data-count="1422" aria-pressed="false">👍 <span>1422</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="live-card" data-cat="talent">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=70" alt="蜘蜘直播美食才艺主播在厨房演示快手家常菜做法" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>二十分钟三菜一汤：厨房直播实录</h3>
+            <p class="meta">主播「小满的锅」· 生活才艺 · 1.3万人在看</p>
+            <div class="row">
+              <button class="like-btn" data-count="2610" aria-pressed="false">👍 <span>2610</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前标签下暂无直播，切换其他频道即可继续浏览蜘蜘直播的推荐内容。</p>
+    </div>
+  </section>
+
+  <!-- CHANNELS -->
+  <section class="section" id="channels" style="background:#ffffff;border-block:1px solid var(--line)" aria-labelledby="channels-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">内容矩阵</span>
+        <h2 id="channels-title">蜘蜘直播的四大内容方向</h2>
+        <p>蜘蜘直播不追求频道数量的堆叠，而是把资源集中到四类能被长期经营的内容方向。每个方向都有独立的选品标准、画质基线与互动玩法，让观众第一次进入就能判断“这里适合我”。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">游戏竞技</span>
+          <h3>看得清每一次操作</h3>
+          <p>蜘蜘直播为竞技类直播间配置了高帧率推流通道，画面在高动态场景下依旧保持细节。主播端的键鼠操作、队伍语音与实时弹幕在同一屏内自然排布，观众不必来回切换，就能跟上战局节奏。</p>
+          <p>平台还会在赛事周期内开设专题页，把赛程、选手资料与回放集中整理，方便错过直播的观众按需补看。</p>
+        </article>
+        <article class="card">
+          <span class="tag">生活才艺</span>
+          <h3>才艺需要被认真对待</h3>
+          <p>唱歌、器乐、舞蹈、厨艺与手工，是蜘蜘直播才艺区的常见内容。平台提供的基础音效面板与灯光建议，让新主播不必购置昂贵设备，也能获得清晰的声画呈现。</p>
+          <p>才艺区的推荐逻辑更看重“停留时长”而非瞬时人气，稳定开播三个月以上的主播会获得更多自然曝光，这也是蜘蜘直播长期坚持的原则。</p>
+        </article>
+        <article class="card">
+          <span class="tag">知识分享</span>
+          <h3>把专业讲成日常语言</h3>
+          <p>影像创作、职场技能、语言学习与生活常识，构成了蜘蜘直播知识分享区的主要内容。主播需在开播前填写内容大纲，观众可以在直播间侧栏提前看到本场要点。</p>
+          <p>每场直播结束后，系统会自动生成要点回顾，方便观众复习，也方便主播复盘自己的表达节奏。</p>
+        </article>
+        <article class="card">
+          <span class="tag">户外探索</span>
+          <h3>信号不稳，也要把现场带回来</h3>
+          <p>户外直播对网络与设备都是考验。蜘蜘直播提供多路网络聚合方案，在山地、海边与城市徒步路线中自动切换码率，尽可能减少卡顿。</p>
+          <p>户外主播还需通过安全报备，平台会提示天气与路线风险。这些谨慎的流程，是蜘蜘直播对观众与主播双方负责的体现。</p>
+        </article>
+        <article class="card">
+          <span class="tag">互动机制</span>
+          <h3>让互动有分寸</h3>
+          <p>蜘蜘直播的弹幕、连麦与礼物提醒都设有频率上限与折叠规则，避免刷屏掩盖真正有价值的信息。观众可以自定义关键词屏蔽，主播可以设置互动白名单。</p>
+          <p>平台希望在热闹与秩序之间找到平衡：既能感受到人群的温度，也不会被噪音打断观看体验。</p>
+        </article>
+        <article class="card">
+          <span class="tag">内容安全</span>
+          <h3>审核不是终点，而是底线</h3>
+          <p>蜘蜘直播采用机器预审与人工复核相结合的方式，对开播画面、语音与文字进行实时检测。违规内容会被即时中断，并进入申诉流程。</p>
+          <p>同时，平台为未成年用户提供使用时长提醒与内容分级，家长可通过绑定账号查看观看摘要，让家庭场景下的观看更安心。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLATFORM -->
+  <section class="section" id="platform" aria-labelledby="platform-title">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">平台实力</span>
+          <h2 id="platform-title">稳定，是蜘蜘直播最不显眼的能力</h2>
+          <p>很多观众对直播平台的印象来自主播，但真正决定体验的往往是看不见的部分：推流节点、转码策略、CDN 调度与播放器缓冲。蜘蜘直播围绕这四层构建了完整链路，在高峰时段也能保持稳定输出。</p>
+          <p>我们把技术投入视为内容生态的地基。只有当画面不卡、声音不飘、互动不延迟，主播才敢做更长线的节目，观众才愿意把晚上的两小时留在这里。</p>
+          <ul class="feature-list">
+            <li><span class="tick" aria-hidden="true">✔</span><span>多节点推流，自动选择就近接入，降低上行波动</span></li>
+            <li><span class="tick" aria-hidden="true">✔</span><span>自适应码率，弱网环境下优先保证连贯而非清晰度</span></li>
+            <li><span class="tick" aria-hidden="true">✔</span><span>播放器秒开优化，首次进入减少等待与黑屏</span></li>
+            <li><span class="tick" aria-hidden="true">✔</span><span>互动消息独立通道，弹幕高峰不影响画面传输</span></li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=70" alt="蜘蜘直播机房内排列整齐的服务器与网络设备" loading="lazy" width="900" height="720">
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="section" aria-labelledby="stats-title">
+    <div class="wrap">
+      <div class="stats-band">
+        <h2 id="stats-title">一份可以对照的运营记录</h2>
+        <p>以下是蜘蜘直播在 2026 年第三季度公布的公开数据，覆盖内容供给、播放质量与社区治理三个维度。</p>
+        <div class="stats-grid">
+          <div><strong>8.6万</strong><span>完成实名认证的开播账号</span></div>
+          <div><strong>42分钟</strong><span>人均单次观看时长</span></div>
+          <div><strong>0.9秒</strong><span>平均首帧加载时间</span></div>
+          <div><strong>24小时</strong><span>内容申诉受理响应</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="section" id="guide" aria-labelledby="guide-title" style="background:#ffffff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观看指南</span>
+        <h2 id="guide-title">第一次使用蜘蜘直播，从这里开始</h2>
+        <p>无论你是在手机、平板还是电脑上观看，蜘蜘直播都尽量保持一致的交互习惯。下面的三条建议，能帮你更快找到想看的内容。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">第一步</span>
+          <h3>先定方向，再逛频道</h3>
+          <p>打开蜘蜘直播后，首页会按你所在时段的活跃度推荐内容。若你不确定想看什么，可以先从四大内容方向里挑一个，再进入对应频道浏览，效率通常高于漫无目的地滑动。</p>
+        </article>
+        <article class="card">
+          <span class="tag">第二步</span>
+          <h3>善用收藏与关注</h3>
+          <p>遇到喜欢的主播，点击收藏会把他放进你的固定列表，开播时会在顶部提示。关注则能收到更完整的开播提醒与节目预告，两者并不重复，建议按使用频率选择。</p>
+        </article>
+        <article class="card">
+          <span class="tag">第三步</span>
+          <h3>调整适合自己的画质</h3>
+          <p>移动网络下建议开启“自动清晰度”，播放器会根据当前网速动态调整。使用 Wi-Fi 且设备性能充足时，可以手动切到高清，细节表现会明显更好。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-inline:auto">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于蜘蜘直播，你可能想了解</h2>
+        <p style="margin-inline:auto">这些是观众和主播咨询最多的问题，我们整理成简短回答，方便快速查阅。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item" data-open="false">
+          <button type="button" aria-expanded="false"><span>蜘蜘直播观看需要注册账号吗？</span><span class="icon" aria-hidden="true">+</span></button>
+          <div class="answer"><p>浏览与观看直播无需登录即可进行。若你需要发送弹幕、收藏主播或接收开播提醒，则需要完成注册。注册流程仅需手机号验证，蜘蜘直播不会要求提供与观看无关的个人信息。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button type="button" aria-expanded="false"><span>在蜘蜘直播开播需要什么设备？</span><span class="icon" aria-hidden="true">+</span></button>
+          <div class="answer"><p>一部性能正常的手机即可开始。若你希望提升画质，可以准备补光灯、外置麦克风与稳定支架。蜘蜘直播的开播端支持横竖屏切换，并在开播前提供网络检测，帮助你判断当前环境是否适合推流。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button type="button" aria-expanded="false"><span>直播过程中出现卡顿怎么办？</span><span class="icon" aria-hidden="true">+</span></button>
+          <div class="answer"><p>首先确认自身网络是否稳定，可尝试切换 Wi-Fi 与移动数据。若问题依旧，请在播放器右下角切换清晰度为“自动”。蜘蜘直播的播放器会记录卡顿节点，你也可以在反馈入口提交时间点，技术团队会据此排查线路问题。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button type="button" aria-expanded="false"><span>如何举报违规内容？</span><span class="icon" aria-hidden="true">+</span></button>
+          <div class="answer"><p>在直播间右上角菜单中点击“举报”，选择对应类型并补充说明即可。蜘蜘直播承诺 24 小时内完成初步受理，处理结果会通过站内消息告知。对于紧急情况，平台会优先中断直播并保留相关记录。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button type="button" aria-expanded="false"><span>蜘蜘直播的内容可以在电视上看吗？</span><span class="icon" aria-hidden="true">+</span></button>
+          <div class="answer"><p>支持。你可以在智能电视或电视盒子的应用市场搜索蜘蜘直播，登录同一账号后即可同步收藏与观看记录。大屏端的界面针对遥控器操作做了简化，频道切换与清晰度调整都集中在首屏。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" aria-labelledby="cta-title">
+    <div class="wrap" style="text-align:center">
+      <h2 id="cta-title">把今晚的时间，交给蜘蜘直播</h2>
+      <p style="max-width:640px;margin-inline:auto;color:var(--ink-2)">无论是想看一场势均力敌的对局、听一段安静的现场弹唱，还是跟着主播走进一条没走过的山路，蜘蜘直播都在这里，准时开播。</p>
+      <div class="hero-actions" style="justify-content:center">
+        <a class="btn btn-primary" href="#featured">浏览热门直播间</a>
+        <button class="btn btn-ghost" type="button" id="copyLink">复制本站链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>蜘蜘直播</h3>
+        <p style="font-size:.9rem">蜘蜘直播是面向中文观众的高清互动直播平台，专注稳定画质与真实互动，让每一次开播与观看都值得被认真对待。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#featured">热门直播</a></li>
+          <li><a href="#channels">频道分类</a></li>
+          <li><a href="#platform">平台实力</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#channels">游戏竞技</a></li>
+          <li><a href="#channels">生活才艺</a></li>
+          <li><a href="#channels">知识分享</a></li>
+          <li><a href="#channels">户外探索</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">举报与申诉</a></li>
+          <li><a href="#faq">主播开播指引</a></li>
+          <li><a href="#guide">观看体验说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蜘蜘直播 · 保留所有权利</span>
+      <span>蜘蜘直播 · 高清互动直播平台</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  if(navToggle && navLinks){
+    navToggle.addEventListener('click', function(){
+      var open = navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+    });
+    navLinks.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  }
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 频道标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#liveGrid .live-card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      if(emptyTip) emptyTip.style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'),10) || 0;
+    var span = btn.querySelector('span');
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('is-liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var n = liked ? base + 1 : base;
+      if(span) span.textContent = n;
+      toast(liked ? '已为这场直播点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var fav = btn.classList.toggle('is-fav');
+      btn.setAttribute('aria-pressed', fav ? 'true' : 'false');
+      btn.textContent = fav ? '已收藏' : '收藏';
+      toast(fav ? '已加入收藏，开播时会提醒你' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('button');
+    btn.addEventListener('click', function(){
+      var open = item.getAttribute('data-open') === 'true';
+      item.setAttribute('data-open', open ? 'false' : 'true');
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ toast('链接已复制，可以分享给朋友了'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(); });
+      } else { fallback(); }
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({ top:0, behavior:'smooth' });
+    });
+  }
+})();
+</script>
+</body>
+</html>
